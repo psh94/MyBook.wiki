@@ -1,10 +1,13 @@
 ## 같은 URL, 다른 HTTP method 일 때, 인터셉터를 어떻게 적용할 수 있을까?
 
-## 1) HttpServletRequest.getMethod() 이용하기
+## 0) 개요
+
 1) POST : /books/1 (책 등록 기능, 로그인 필요함)
 2) GET : /books/1 (책 조회 기능, 로그인 필요 없음)
-
 - 위와 같은 URL이 있다고 해보자.
+
+## 1) HttpServletRequest.getMethod() 이용하기
+
 - 인터셉터는 URL에 대해서만 적용할 수 있다.
 - URL이 같기 때문에 인터셉터를 적용하려면 각각의 인터셉터가 필요하다.
 
